@@ -1,0 +1,13 @@
+# environment variables & secrets
+.env
+.env.*
+!.env.exmaple
+
+#python environment & bytecode
+.venv/
+__pycache__/
+*.py[cod]
+
+#logs
+logs/
+*.log
