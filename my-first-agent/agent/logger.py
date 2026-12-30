@@ -24,7 +24,7 @@ def setup_logger(name: str = "agent", level: str = "INFO") -> logging.Logger:
     file_handler = RotatingFileHandler(
         filename=log_dir / "app.log",
         maxBytes=1_000_000,  # 1 MB per file
-        backupCount=3,       # Keep only the last 3 backups
+        backupCount=2,       # Keep only the last 3 backups
         encoding="utf-8",
     )
     file_handler.setFormatter(formatter)

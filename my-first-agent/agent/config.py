@@ -25,3 +25,7 @@ def load_settings() -> Settings:
         api_key=get_required_env("TEST_API_KEY"),
         log_level=os.getenv("LOG_LEVEL", "INFO").upper().strip(),
     )
+def mask_secret(value: str) -> str:
+    if len(value) >= 8:
+        return f"****{value[-4:]}"
+    return "****"
